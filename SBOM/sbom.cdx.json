@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/glog"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "glog",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "glog"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "553dd5f8ff8fa9f50643c904d718eaaf889db04daf35b5e3a624c87740057ccf"
+        }
+      ],
+      "purl": "pkg:rpm/glog@0.3.5-1",
+      "type": "library",
+      "version": "0.3.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7580e408a2c0b5a89ca214739978ce6ff480b5e7d8d7698a2aa92fadc484d1e0"
+        }
+      ],
+      "name": "glog-0.3.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/google/glog/archive/v0.3.5/glog-0.3.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "glog-0.3.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/glog"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "glog",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "glog"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "553dd5f8ff8fa9f50643c904d718eaaf889db04daf35b5e3a624c87740057ccf"
+        }
+      ],
+      "purl": "pkg:rpm/glog@0.3.5-1",
+      "type": "library",
+      "version": "0.3.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

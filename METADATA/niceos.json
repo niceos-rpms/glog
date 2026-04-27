@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:google:glog:*:*:*:*:*:*:*:*",
+      "reason": "github google/glog"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:glog:glog:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc-c++",
+      "gflags-devel >= 2.1.0",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "gflags-devel >= 2.1.0",
+      "glog(x86-64) = 0.3.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/glog@0.3.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "553dd5f8ff8fa9f50643c904d718eaaf889db04daf35b5e3a624c87740057ccf",
+  "metadata_format": 2,
+  "package_dir": "glog",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/glog.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "glog-0.3.5.tar.gz",
+        "gost12": "47e840701707031e0a7c8c81989e6c7b11e35a36e65bc177dd0de52fe15522a4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "glog-0.3.5.tar.gz",
+        "remote_url": "https://github.com/google/glog/archive/v0.3.5/glog-0.3.5.tar.gz",
+        "sha256": "7580e408a2c0b5a89ca214739978ce6ff480b5e7d8d7698a2aa92fadc484d1e0",
+        "size": 532275,
+        "token": "https://github.com/google/glog/archive/v0.3.5/glog-0.3.5.tar.gz",
+        "wanted": "glog-0.3.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.3.5-1",
+    "gost12": "c19e1402e795c7673dc6ea90278733baf06d6af050472f387e9ed5049d25c847",
+    "license": "BSD-3-Clause",
+    "name_tag": "glog",
+    "preprocessed_sha256": "762906053cff1a0e667112152426d3c1b30701dbb21e7313fd25a7c15a822614",
+    "release": "1",
+    "sha256": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96",
+    "summary": "C++ application logging library",
+    "url": "https://github.com/google/glog",
+    "version": "0.3.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "google/glog"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

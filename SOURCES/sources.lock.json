@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "glog-0.3.5.tar.gz",
+      "gost12": "47e840701707031e0a7c8c81989e6c7b11e35a36e65bc177dd0de52fe15522a4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "glog-0.3.5.tar.gz",
+      "remote_url": "https://github.com/google/glog/archive/v0.3.5/glog-0.3.5.tar.gz",
+      "sha256": "7580e408a2c0b5a89ca214739978ce6ff480b5e7d8d7698a2aa92fadc484d1e0",
+      "size": 532275,
+      "token": "https://github.com/google/glog/archive/v0.3.5/glog-0.3.5.tar.gz",
+      "wanted": "glog-0.3.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "glog",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.3.5-1",
+    "name": "glog",
+    "release": "1",
+    "version": "0.3.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "glog.spec",
+    "gost12": "c19e1402e795c7673dc6ea90278733baf06d6af050472f387e9ed5049d25c847",
+    "preprocessed_sha256": "762906053cff1a0e667112152426d3c1b30701dbb21e7313fd25a7c15a822614",
+    "sha256": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "glog",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.3.5-1",
+        "old": "0.3.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "glog",
+        "old": "glog"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.3.5",
+        "old": "0.3.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "glog-0.3.5.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96",
+      "exists_in_core": true,
+      "new_sha256": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96",
+      "old_lock_sha256": "6650feac1f4e0bb92120d541b357586c27fbde1c4d7af03bf82eca453a144d96"
+    },
+    "spec_file": "glog.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "glog",
+  "run_id": "20260427T175349Z"
+}
